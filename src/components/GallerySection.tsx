@@ -7,8 +7,15 @@ import foto2 from "@/assets/foto-normal-2.jpg";
 import foto3 from "@/assets/foto-normal-3.jpg";
 import foto4 from "@/assets/foto-normal-4.jpg";
 import foto5 from "@/assets/foto-normal-5.jpg";
+import foto6 from "@/assets/foto-normal-6.jpg";
+import foto7 from "@/assets/foto-normal-7.jpg";
+import foto8 from "@/assets/foto-normal-8.jpg";
+import foto9 from "@/assets/foto-normal-9.jpg";
+import foto10 from "@/assets/foto-normal-10.jpg";
 
-const images = [galeria1, despues1, despues2, despues3, foto1, foto2, foto3, foto4, foto5];
+
+
+const images = [galeria1, despues1, despues2, despues3, foto1, foto2, foto3, foto4, foto5, foto6,foto7,foto8,foto9,foto10];
 
 const GallerySection = () => (
   <section className="py-20 bg-muted">

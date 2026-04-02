@@ -3,10 +3,22 @@ import { useState, useCallback } from "react";
 
 const reviews = [
   {
+    name: "Gema",
+    badge: "3 reseñas · 7 fotos",
+    time: "Hace 2 meses",
+    text: "He realizado una obra integral .Son magníficos tanto Gigi como Adrián trabajadores serios competentes .te asesoran te aconsejan y te ayudan en todo hasta terminar la obra.He quedado MUY SATISFECHA de verdad no dudéis en llamarlos si necesitáis reformar .Muchas gracias por todo.Estoy Feliz Enhorabuena mis obreros favoritos .Sois unos CRACKS",
+  },
+  {
     name: "EversT",
     badge: "1 reseña · 14 fotos",
     time: "Hace 4 meses",
     text: "Un trato profesional, una persona cercana y detallista que te va informando a cada paso y dando su opinión mas sincera. En mi caso yo vivo en el extranjero y necesitaba a alguien que pudiera ayudarme prácticamente en todo. Ya si vives en Málaga como en el extranjero y necesita a alguien de confianza y profesional que se encargue de tu reforma este es tu sitio. Sin duda contaré con el para mi próximo proyecto.",
+  },
+  {
+    name: "Mariano Balestrieri",
+    badge: "10 reseñas · 1 fotos",
+    time: "Hace 8 meses",
+    text: "Muy contento con el trabajo, el baño a reformar era bastante antiguillo y necesitaba un cambio radical. Y así ha sido, me falta solo que traigan la mampara desde el proveedor para poder utilizarlo 100%. La reforma ha sido rápida y efectiva, agradezco sobre todo la respuesta rápida sobre algunas dudas y el haberlas resuelta de la mejor forma. Gracias, espero tener dinero para hacer más cosas en casa y llamaros!!! Jajajaja",
   },
   {
     name: "Piedad Garcia",
@@ -26,6 +38,13 @@ const reviews = [
     time: "Hace un año",
     text: "He reformado mis dos baños completamente. Estoy muy contenta con el resultado. Son muy profesionales y de total confianza. Te ayudan a tomar decisiones para aprovechar mejor el espacio.",
   },
+  {
+    name: "Adriano Andres Moreno Moreno",
+    badge: "20 reseñas · 2 fotos",
+    time: "Hace un año",
+    text: "Excelente equipo de reformas,  que trabajan con gran seriedad y rapidez y ajustándose al presupuesto detallado que te hacen previamente y a un precio muy competitivo.     He realizado la reforma completa de mi apartamento,  incluida fontanería, electricidad,  suelos,  baño,  y todo ha quedado impecable,  con un nivel de acabados y detalle de los que hoy en día ya son difíciles de encontrar.   Volveré a contar con ellos en el futuro,  estoy seguro.",
+  },
+  
 ];
 
 const GoogleReviews = () => {
